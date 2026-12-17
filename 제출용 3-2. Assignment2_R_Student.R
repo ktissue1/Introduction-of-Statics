@@ -59,7 +59,7 @@ if (!is.na(critical_z) && !is.na(z_stat)) {
   # TODO: abline(v=..., lty=...)을 이용해 수직선 2개를 추가할 것
   abline(v=critical_z, lty=2)
   abline(v=z_stat, lty=3)
-  lines(z, y, lwd=2)
+  lines(x, y, lwd=2)
   # 주의: polygon()을 plot() 뒤에 추가하면 곡선을 덮을 수 있으므로
   #       마지막에 lines(x, y)로 밀도곡선을 다시 그려도 됨
 }
